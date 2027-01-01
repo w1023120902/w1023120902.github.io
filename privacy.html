@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · 隐私政策 — Zhiwei Feng Shui Compass</title>
+  <style>
+    :root {
+      --bg: #0d0e12;
+      --surface: #171920;
+      --card: #1e212b;
+      --border: #2e3342;
+      --gold: #d4af37;
+      --gold-light: #f3d57b;
+      --gold-dim: #8c7326;
+      --text: #f5f1e8;
+      --muted: #a5a196;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      color: var(--gold-light);
+      font-weight: 800;
+      font-size: 16px;
+      text-decoration: none;
+    }
+    .lang-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-btn.active {
+      background: rgba(212, 175, 55, 0.22);
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--gold-light);
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: var(--gold-light);
+      border-left: 3px solid var(--gold);
+      padding-left: 10px;
+    }
+    p, li { font-size: 14.5px; color: #e6e1d6; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--gold-light); }
+    code {
+      background: var(--surface);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: var(--gold-light);
+    }
+    .note {
+      background: var(--surface);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-top: 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">← Zhiwei Studio</a>
+      <div class="lang-tabs" role="tablist">
+        <button class="lang-btn active" onclick="setLang('zh-cn', this)">简体中文</button>
+        <button class="lang-btn" onclick="setLang('zh-tw', this)">繁體中文</button>
+        <button class="lang-btn" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('vi', this)">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <!-- 简体中文 -->
+      <article id="panel-zh-cn" class="panel active">
+        <h1>隐私政策与使用条款 — 知微风水罗盘</h1>
+        <div class="updated">应用包名：<code>com.zhiwei.luopan</code> · 开发者：Zhiwei Studio · 最后更新：2027-01-01</div>
+        <p>欢迎使用 <strong>知微风水罗盘（Zhiwei Feng Shui Compass）</strong>。我们高度重视您的隐私与数据安全，本政策说明本应用如何处理信息以及您的权利。</p>
+
+        <h2>1. 无需账号与纯离线核心运算</h2>
+        <p>本应用无需注册或登录账号。罗盘二十四山、先后天八卦、洛书九星、八宅命卦、鲁班尺及黄历择日等核心功能均在您的设备本地离线完成，不会将您的出生年份、性别、测量角度、户型图或看房档案上传至开发者服务器。</p>
+
+        <h2>2. 设备权限说明</h2>
+        <ul>
+          <li><strong>相机权限（<code>CAMERA</code>，可选）</strong>：仅在您主动进入「实景 AR」标签页时用于本地实时画面叠加显示罗盘与截图导出。画面不会上传至云端；应用已在 Android 清单中显式移除 <code>RECORD_AUDIO</code> 麦克风权限，绝不录音。</li>
+          <li><strong>相册 / 户型图导入与保存</strong>：导入户型图采用系统 Photo Picker；导出高清 PNG 堪舆报告采用系统 <code>MediaStore</code>（保存至相册 <code>Pictures/ZhiweiLuopan</code>）与临时分享缓存，不申请读取全盘相册的宽泛权限。</li>
+          <li><strong>传感器（磁力计 / 加速度计 / 陀螺仪）</strong>：仅在本地计算方位角与水平仪状态，不会离开您的设备。</li>
+          <li><strong>无定位与通讯录权限</strong>：本应用不申请 GPS 精确定位（<code>ACCESS_FINE_LOCATION</code>）、通讯录或短信权限。</li>
+        </ul>
+
+        <h2>3. 第三方服务与广告/内购数据处理</h2>
+        <ul>
+          <li><strong>Google AdMob（广告服务）</strong>：在免费版中，我们接入 Google AdMob 展示横幅广告及用户主动触发的激励视频广告。Google AdMob 及其合作方可能会收集或使用您的<strong>广告 ID（<code>AD_ID</code>）</strong>、设备信息、粗略 IP 估算区域、应用交互与诊断日志，用于广告投放、频率控制及反作弊校验。欧盟/欧洲经济区及英国用户将通过 Google UMP（用户消息平台）弹窗自主管理广告个性化同意选项，且可随时在应用设置中重新调整。详见 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私权政策</a>。</li>
+          <li><strong>Google Play Billing（应用内购买）</strong>：一次性买断升级商品 <code>com.zhiwei.luopan.pro_lifetime</code> 的支付与账单完全由 Google Play 结算系统安全处理，开发者不会接触或存储您的银行卡信息。</li>
+        </ul>
+
+        <h2>4. 数据存储与删除方式</h2>
+        <p>语言偏好、阻尼灵敏度、磁偏角微调值、八宅参数与本地看房档案仅保存在设备本地（SharedPreferences）。您可随时在「户型立极 → 本地看房档案」中逐条删除记录，或在 Android 系统「设置 → 应用 → 知微风水罗盘 → 存储 → 清除数据」彻底清除全部本地数据，或直接卸载应用。</p>
+
+        <h2>5. 儿童隐私保护</h2>
+        <p>本应用面向一般成年及青少年传统文化爱好者，不会故意收集 13 周岁以下儿童的个人身份信息。</p>
+
+        <h2>6. 文化参考免责声明</h2>
+        <div class="note">
+          本应用仅提供东方传统文化参考、空间朝向测量与家居美学布局辅助工具，不承诺或保证任何医疗、财务、婚恋或人生结果，亦不替代专业建筑测绘仪器。
+        </div>
+
+        <h2>7. 联系我们</h2>
+        <p>如对本隐私政策或数据权利有任何疑问，请联系开发者邮箱：<a href="mailto:wanghaijingdeyx@gmail.com">wanghaijingdeyx@gmail.com</a></p>
+      </article>
+
+      <!-- 繁體中文 -->
+      <article id="panel-zh-tw" class="panel">
+        <h1>隱私權政策與使用條款 — 知微風水羅盤</h1>
+        <div class="updated">套件名稱：<code>com.zhiwei.luopan</code> · 開發者：Zhiwei Studio · 最後更新：2027-01-01</div>
+        <p>歡迎使用 <strong>知微風水羅盤（Zhiwei Feng Shui Compass）</strong>。我們致力於保護您的隱私，本政策說明資料處理方式與您的選擇。</p>
+
+        <h2>1. 無需帳號與離線核心運算</h2>
+        <p>本應用無需註冊或登入。羅盤、二十四山、八卦、洛書、八宅命卦、魯班尺及黃曆擇日均於裝置本機離線運算，開發者不會蒐集或上傳您的出生年份、性別、測量數據或戶型檔案。</p>
+
+        <h2>2. 權限使用說明</h2>
+        <ul>
+          <li><strong>相機權限（<code>CAMERA</code>，選用）</strong>：僅在開啟「實景 AR」時用於即時疊加羅盤畫面，不會上傳雲端；已明確移除 <code>RECORD_AUDIO</code> 麥克風權限。</li>
+          <li><strong>戶型圖匯入與匯出</strong>：採用系統 Photo Picker 與 <code>MediaStore</code> 儲存高清報告 PNG，不申請廣泛檔案存取權限。</li>
+          <li><strong>感測器</strong>：磁力計、加速度計與陀螺儀資料僅於本機計算方位。</li>
+          <li><strong>無定位權限</strong>：不申請 GPS 精確定位、通訊錄或簡訊權限。</li>
+        </ul>
+
+        <h2>3. 第三方 SDK（廣告與內購）</h2>
+        <ul>
+          <li><strong>Google AdMob</strong>：免費版使用 Google AdMob 展示橫幅與激勵廣告，Google 可能依據其隱私政策蒐集<strong>廣告 ID（<code>AD_ID</code>）</strong>、裝置資訊、互動與診斷資料以投放廣告及防止詐欺。歐洲經濟區與英國用戶可透過 UMP 視窗管理隱私同意設定。詳見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</li>
+          <li><strong>Google Play Billing</strong>：一次性買斷商品 <code>com.zhiwei.luopan.pro_lifetime</code> 交易完全由 Google Play 處理，開發者無法存取您的付款卡資訊。</li>
+        </ul>
+
+        <h2>4. 資料刪除方式</h2>
+        <p>本機設定與看房檔案僅存於裝置端，您可於 App 內刪除單筆檔案，或至系統設定「清除資料」或解除安裝以永久移除。</p>
+
+        <h2>5. 文化參考免責聲明</h2>
+        <div class="note">本應用僅提供傳統風水文化參考與空間朝向輔助，不保證任何健康、財務或人生結果，亦不替代專業測繪儀器。</div>
+
+        <h2>6. 聯絡我們</h2>
+        <p>如有任何疑問，請聯絡：<a href="mailto:wanghaijingdeyx@gmail.com">wanghaijingdeyx@gmail.com</a></p>
+      </article>
+
+      <!-- English -->
+      <article id="panel-en" class="panel">
+        <h1>Privacy Policy &amp; Terms — Zhiwei Feng Shui Compass</h1>
+        <div class="updated">Package ID: <code>com.zhiwei.luopan</code> · Developer: Zhiwei Studio · Last Updated: January 1, 2027</div>
+        <p>Thank you for using <strong>Zhiwei Feng Shui Compass</strong>. Your privacy matters to us. This policy explains what information is processed when you use the app and the choices available to you.</p>
+
+        <h2>1. No Account &amp; Offline Core Calculations</h2>
+        <p>No account registration or login is required. All core calculations (Luo Pan 24 Mountains, Bagua, Luo Shu Nine Stars, Ba Zhai Kua, Lu Ban Ruler, and Almanac) run 100% locally on your device. We do not operate a backend server and do not upload your birth year, gender, saved property archives, or floor plans.</p>
+
+        <h2>2. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera (<code>CAMERA</code>, optional)</strong>: Requested only when you open the AR Live tab to display the live compass overlay on your screen. Video frames are never uploaded to our servers. Microphone audio permission (<code>RECORD_AUDIO</code>) is explicitly removed from the app manifest.</li>
+          <li><strong>Photos &amp; Report Export</strong>: Floor-plan import uses the Android system Photo Picker. Saving high-resolution PNG reports uses <code>MediaStore</code> (<code>Pictures/ZhiweiLuopan</code>) and temporary cache sharing via <code>FileProvider</code> without broad gallery permissions.</li>
+          <li><strong>Motion Sensors</strong>: Magnetometer, accelerometer, and gyroscope readings are processed strictly in memory for heading and level calculation.</li>
+          <li><strong>No Location or Contacts</strong>: We do not request GPS location (<code>ACCESS_FINE_LOCATION</code>), contacts, or SMS permissions.</li>
+        </ul>
+
+        <h2>3. Third-Party Services (Ads &amp; In-App Purchases)</h2>
+        <ul>
+          <li><strong>Google AdMob</strong>: The free version displays banner ads and user-initiated rewarded video ads served by Google AdMob. AdMob may collect or process the <strong>Advertising ID (<code>AD_ID</code>)</strong>, device/app diagnostics, approximate IP-derived region, and ad interaction data for ad delivery, measurement, and fraud prevention. Users in the EEA/UK can manage consent via Google's User Messaging Platform (UMP) dialog and reopen ad privacy settings from the app. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          <li><strong>Google Play Billing</strong>: Optional one-time purchase (<code>com.zhiwei.luopan.pro_lifetime</code>) is processed entirely by Google Play. Zhiwei Studio never receives or stores your payment card details.</li>
+        </ul>
+
+        <h2>4. Data Retention &amp; Deletion</h2>
+        <p>Your preferences, calibration offset, Ba Zhai settings, and property records are stored locally on your device. You can delete individual archive records inside the Floor Plan tab, clear app storage in Android Settings, or uninstall the app to remove all local data permanently.</p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>This app is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+        <h2>6. Cultural Reference Disclaimer</h2>
+        <div class="note">This app provides traditional Feng Shui orientation concepts for cultural reference, spatial awareness, and home layout inspiration only. It does not guarantee specific health, financial, or life outcomes and is not a substitute for professional surveying equipment.</div>
+
+        <h2>7. Contact Us</h2>
+        <p>For privacy inquiries or support, contact: <a href="mailto:wanghaijingdeyx@gmail.com">wanghaijingdeyx@gmail.com</a></p>
+      </article>
+
+      <!-- Tiếng Việt -->
+      <article id="panel-vi" class="panel">
+        <h1>Chính Sách Quyền Riêng Tư — La Bàn Phong Thủy Zhiwei</h1>
+        <div class="updated">Mã gói: <code>com.zhiwei.luopan</code> · Nhà phát triển: Zhiwei Studio · Cập nhật: 01/01/2027</div>
+        <p>Cảm ơn bạn đã sử dụng <strong>La Bàn Phong Thủy Zhiwei (Zhiwei Feng Shui Compass)</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn.</p>
+
+        <h2>1. Không Cần Tài Khoản &amp; Xử Lý Ngoại Tuyến</h2>
+        <p>Ứng dụng không yêu cầu đăng nhập. Toàn bộ phép tính La bàn, 24 Sơn, Bát Quái, Bát Trạch, Thước Lỗ Ban và Hoàng Lịch hoạt động 100% ngoại tuyến trên thiết bị. Chúng tôi không tải lên máy chủ năm sinh, giới tính hay ảnh mặt bằng của bạn.</p>
+
+        <h2>2. Quyền Thiết Bị</h2>
+        <ul>
+          <li><strong>Camera (<code>CAMERA</code>, tùy chọn)</strong>: Chỉ sử dụng khi mở thẻ AR để hiển thị la bàn thực tế. Hình ảnh không gửi lên đám mây và quyền ghi âm (<code>RECORD_AUDIO</code>) đã bị loại bỏ hoàn toàn.</li>
+          <li><strong>Ảnh mặt bằng &amp; Xuất báo cáo</strong>: Dùng trình chọn ảnh hệ thống (Photo Picker) và <code>MediaStore</code> để lưu ảnh PNG vào <code>Pictures/ZhiweiLuopan</code>.</li>
+          <li><strong>Không yêu cầu vị trí GPS</strong>: Không truy cập định vị chính xác, danh bạ hay tin nhắn.</li>
+        </ul>
+
+        <h2>3. Dịch Vụ Bên Thứ Ba (Quảng Cáo &amp; Thanh Toán)</h2>
+        <ul>
+          <li><strong>Google AdMob</strong>: Phiên bản miễn phí hiển thị quảng cáo banner và quảng cáo tặng thưởng. AdMob có thể thu thập <strong>Mã quảng cáo (<code>AD_ID</code>)</strong>, thông tin thiết bị và tương tác quảng cáo để phân phối quảng cáo và chống gian lận. Xem <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách của Google</a>.</li>
+          <li><strong>Google Play Billing</strong>: Gói nâng cấp mua 1 lần (<code>com.zhiwei.luopan.pro_lifetime</code>) được xử lý hoàn toàn bởi Google Play.</li>
+        </ul>
+
+        <h2>4. Xóa Dữ Liệu</h2>
+        <p>Dữ liệu hồ sơ chỉ lưu cục bộ trên máy. Bạn có thể xóa từng mục trong ứng dụng, xóa bộ nhớ ứng dụng trong Cài đặt Android hoặc gỡ cài đặt.</p>
+
+        <h2>5. Tuyên Bố Miễn Trừ Trách Nhiệm</h2>
+        <div class="note">Ứng dụng chỉ mang tính tham khảo văn hóa phong thủy truyền thống và hỗ trợ đo hướng không gian; không cam kết kết quả tài chính hay sức khỏe và không thay thế thiết bị đo đạc chuyên dụng.</div>
+
+        <h2>6. Liên Hệ</h2>
+        <p>Mọi thắc mắc xin gửi về: <a href="mailto:wanghaijingdeyx@gmail.com">wanghaijingdeyx@gmail.com</a></p>
+      </article>
+    </div>
+  </div>
+
+  <script>
+    function setLang(code, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('panel-' + code).classList.add('active');
+      btn.classList.add('active');
+      document.documentElement.lang = code;
+    }
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q) {
+      const target = document.querySelector(`.lang-btn[onclick*="'${q}'"]`);
+      if (target) target.click();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhiwei Studio · 知微工作室</title>
+  <meta name="description" content="Zhiwei Studio official developer site for Zhiwei Feng Shui Compass (com.zhiwei.luopan), Privacy Policy, and app-ads.txt." />
+  <style>
+    :root {
+      --bg: #0d0e12;
+      --surface: #171920;
+      --card: #1e212b;
+      --border: #2e3342;
+      --gold: #d4af37;
+      --gold-light: #f3d57b;
+      --gold-dim: #8c7326;
+      --text: #f5f1e8;
+      --muted: #a5a196;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      background: radial-gradient(circle at top, #1b1812 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-dim);
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 14px 0 8px;
+      font-size: 32px;
+      color: var(--gold-light);
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 auto;
+      max-width: 600px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: var(--gold-light);
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+      color: var(--text);
+    }
+    li { margin-bottom: 6px; font-size: 14.5px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    a.btn-primary {
+      background: var(--gold);
+      color: #1a1405;
+    }
+    a.btn-outline {
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-light);
+      background: var(--surface);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 40px;
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+    footer a { color: var(--gold-light); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Zhiwei Studio · com.zhiwei.*</span>
+      <h1>知微工作室 · Zhiwei Studio</h1>
+      <p class="subtitle">Offline-first cultural orientation utilities &amp; minimalist mobile tools crafted for Android.</p>
+    </header>
+
+    <section class="card">
+      <h2>Zhiwei Feng Shui Compass（知微风水罗盘）</h2>
+      <div class="meta">Package ID: <code>com.zhiwei.luopan</code> · Languages: 简体中文 / 繁體中文 / English / Tiếng Việt</div>
+      <p style="margin:0;color:var(--muted);font-size:14.5px;">
+        A privacy-first, offline vector Luo Pan combining classical 24 Mountains, Later &amp; Early Heaven Bagua,
+        Luo Shu Nine Stars, gimbal-lock-free 3D AR live overlay, offline Almanac, personal Ba Zhai Kua calculator,
+        floor-plan overlay PNG exporter, and dual-track Lu Ban ruler.
+      </p>
+      <ul>
+        <li>100% offline core calculations — no user account required, no GPS location permission.</li>
+        <li>Optional camera access strictly for live AR preview (microphone audio explicitly removed).</li>
+        <li>Transparent monetization: optional Google AdMob ads &amp; one-time Lifetime Pro upgrade via Google Play Billing.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy.html">Privacy Policy / 隐私政策</a>
+        <a class="btn btn-outline" href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Support &amp; Contact · 联系我们</h2>
+      <p style="margin:0;font-size:14.5px;color:var(--muted);">
+        Questions, feedback, or privacy inquiries: <a href="mailto:wanghaijingdeyx@gmail.com" style="color:var(--gold-light);">wanghaijingdeyx@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2027 Zhiwei Studio · Cultural reference &amp; spatial orientation tools only.<br />
+      <a href="./privacy.html">Privacy Policy</a> · <a href="./app-ads.txt">app-ads.txt</a>
+    </footer>
+  </div>
+</body>
+</html>
